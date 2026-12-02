@@ -6,5 +6,8 @@ Aqui, por meio do Departamento de Tecnologia da Informação (DETEC), desenvolve
 
 🌐 Nosso compromisso é transformar ideias em soluções que fazem a diferença na vida dos cidadãos.
 
-<img width="100%"
-src="https://riobrancodosul.atende.net/cidadao/load-image/id/EEB7A1D7BC6D092CBB0A59F72A150DEAE6B0B554">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg">
+  <img alt="Rio Branco do Sul - Capital do Cimento" src="./banner-light.svg" width="100%">
+</picture>
